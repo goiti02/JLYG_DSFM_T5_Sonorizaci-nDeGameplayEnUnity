@@ -12,6 +12,8 @@ GameObject:
   - component: {fileID: 1544650614272011792}
   - component: {fileID: 1544650614272011793}
   - component: {fileID: 1544650614272011794}
+  - component: {fileID: 7147841133585211224}
+  - component: {fileID: 4275477839168748116}
   m_Layer: 11
   m_Name: Player Controller
   m_TagString: Untagged
@@ -48,6 +50,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _stats: {fileID: 11400000, guid: 05e6a06c5af93134ab98ff12e2c27265, type: 2}
+  Interactuable:
+    serializedVersion: 2
+    m_Bits: 0
+  EnemyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  pickablesText: {fileID: 0}
+  interactuableRadius: 1.8
+  attackRange: 1.5
+  attackCooldown: 0.4
+  attackDamage: 1
 --- !u!50 &1544650614272011793
 Rigidbody2D:
   serializedVersion: 5
@@ -112,6 +125,31 @@ CapsuleCollider2D:
   m_Offset: {x: -0.14118125, y: 0.4818796}
   m_Size: {x: 0.49367347, y: 0.9637592}
   m_Direction: 0
+--- !u!114 &7147841133585211224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1544650614272011804}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b007bd438e73b354aa692aeb3e21002f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem.PlayerDamageReceiver
+  hurtCooldown: 0.35
+--- !u!114 &4275477839168748116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1544650614272011804}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdee19849ec47df4f84148c3428f532d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VolumetricAudio::VolumetricAudio.VA_AudioListener
 --- !u!1 &2969068311587289281
 GameObject:
   m_ObjectHideFlags: 0
@@ -4928,7 +4966,7 @@ ParticleSystem:
     vectorLabel1_3: W
 --- !u!199 &2969068311587289283
 ParticleSystemRenderer:
-  serializedVersion: 6
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -4947,6 +4985,8 @@ ParticleSystemRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -4968,9 +5008,11 @@ ParticleSystemRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 965
+  m_MaskInteraction: 0
   m_RenderMode: 0
   m_MeshDistribution: 0
   m_SortMode: 0
@@ -5002,7 +5044,6 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
-  m_MaskInteraction: 0
 --- !u!1 &2969068311631949165
 GameObject:
   m_ObjectHideFlags: 0
@@ -9761,7 +9802,7 @@ ParticleSystem:
     vectorLabel1_3: W
 --- !u!199 &2969068311631949167
 ParticleSystemRenderer:
-  serializedVersion: 6
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -9780,6 +9821,8 @@ ParticleSystemRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -9801,9 +9844,11 @@ ParticleSystemRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 965
+  m_MaskInteraction: 0
   m_RenderMode: 0
   m_MeshDistribution: 0
   m_SortMode: 0
@@ -9835,7 +9880,6 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
-  m_MaskInteraction: 0
 --- !u!1 &2969068311871471200
 GameObject:
   m_ObjectHideFlags: 0
@@ -10026,10 +10070,6 @@ MonoBehaviour:
   _launchParticles: {fileID: 2969068312669941334}
   _moveParticles: {fileID: 2969068311631949152}
   _landParticles: {fileID: 2969068312368229178}
-  _footsteps:
-  - {fileID: 8300000, guid: 5d94063f45167b04ab62585e436da58c, type: 3}
-  - {fileID: 8300000, guid: b5803c17557c59c40bf3a6d69cb46cb3, type: 3}
-  - {fileID: 8300000, guid: 1876767bf7cbf284394dc3817af9593c, type: 3}
 --- !u!1 &2969068312368229159
 GameObject:
   m_ObjectHideFlags: 0
@@ -14846,7 +14886,7 @@ ParticleSystem:
     vectorLabel1_3: W
 --- !u!199 &2969068312368229177
 ParticleSystemRenderer:
-  serializedVersion: 6
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -14865,6 +14905,8 @@ ParticleSystemRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -14886,9 +14928,11 @@ ParticleSystemRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 965
+  m_MaskInteraction: 0
   m_RenderMode: 0
   m_MeshDistribution: 0
   m_SortMode: 0
@@ -14920,7 +14964,6 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
-  m_MaskInteraction: 0
 --- !u!1 &2969068312619346368
 GameObject:
   m_ObjectHideFlags: 0
@@ -19738,7 +19781,7 @@ ParticleSystem:
     vectorLabel1_3: W
 --- !u!199 &2969068312619346370
 ParticleSystemRenderer:
-  serializedVersion: 6
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -19757,6 +19800,8 @@ ParticleSystemRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -19778,9 +19823,11 @@ ParticleSystemRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 965
+  m_MaskInteraction: 0
   m_RenderMode: 0
   m_MeshDistribution: 0
   m_SortMode: 0
@@ -19812,7 +19859,6 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
-  m_MaskInteraction: 0
 --- !u!1 &2969068312669941331
 GameObject:
   m_ObjectHideFlags: 0
@@ -24629,7 +24675,7 @@ ParticleSystem:
     vectorLabel1_3: W
 --- !u!199 &2969068312669941333
 ParticleSystemRenderer:
-  serializedVersion: 6
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -24648,6 +24694,8 @@ ParticleSystemRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -24669,9 +24717,11 @@ ParticleSystemRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 965
+  m_MaskInteraction: 0
   m_RenderMode: 0
   m_MeshDistribution: 0
   m_SortMode: 0
@@ -24703,7 +24753,6 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
-  m_MaskInteraction: 0
 --- !u!1 &2969068312704584582
 GameObject:
   m_ObjectHideFlags: 0
@@ -24747,6 +24796,8 @@ GameObject:
   - component: {fileID: 2969068313154050965}
   - component: {fileID: 2969068313154050967}
   - component: {fileID: 7349270342650443465}
+  - component: {fileID: 5379815571374540944}
+  - component: {fileID: 3441944158065051087}
   m_Layer: 11
   m_Name: Sprite
   m_TagString: Untagged
@@ -24771,6 +24822,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &2969068313154050967
 SpriteRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -24789,6 +24841,8 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -24810,9 +24864,11 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 20
+  m_MaskInteraction: 0
   m_Sprite: {fileID: 798274327, guid: 3833347c589931543910b9afad6449d7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -24822,7 +24878,6 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
   m_SpriteSortPoint: 1
 --- !u!95 &7349270342650443465
 Animator:
@@ -24846,6 +24901,251 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!82 &5379815571374540944
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2969068313154050964}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &3441944158065051087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2969068313154050964}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46d8c4ef7bc2ba1478fdc58acffad879, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem.PlayerAudioController
+  jumpSound:
+    clip: {fileID: 8300000, guid: dc7d8e8905a39c34ba19b42949544716, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.85
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  doubleJumpSound:
+    clip: {fileID: 0}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 1
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  dashSound:
+    clip: {fileID: 8300000, guid: 961d1e56a1e764345ae82b2638a2c133, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.9
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  attackSound:
+    clip: {fileID: 8300000, guid: 66716285dfd41324ca3bb46f43c839c9, type: 3}
+    variations:
+    - {fileID: 8300000, guid: 4af8793f5b4cc9e4ea190addba039104, type: 3}
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.95
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  hurtSound:
+    clip: {fileID: 8300000, guid: ad5b2dbfca4f2254d9a7d77d2445fc8a, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.95
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  defaultLandSound:
+    clip: {fileID: 8300000, guid: a834c6fa6523b8e4195518a75f4ed192, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.8
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  defaultFootstepSound:
+    clip: {fileID: 8300000, guid: a834c6fa6523b8e4195518a75f4ed192, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  useAnimationEventForAttack: 1
+  surfaceDatabase: {fileID: 11400000, guid: bd04340bf602b64438d9b679ca2a3718, type: 2}
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294965247
+  groundRayDistance: 1.6
+  minHorizontalInputForStep: 0.1
+  minFootstepInterval: 0.18
+  minImpactForLandSound: 1.5
 --- !u!1 &2969068313184073011
 GameObject:
   m_ObjectHideFlags: 0
@@ -24880,7 +25180,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!96 &2969068313184073013
 TrailRenderer:
-  serializedVersion: 3
+  serializedVersion: 4
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -24899,6 +25199,8 @@ TrailRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -24920,9 +25222,11 @@ TrailRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_Time: 0.1
   m_PreviewTimeScale: 1
   m_Parameters:
@@ -24990,7 +25294,6 @@ TrailRenderer:
     shadowBias: 0.5
     generateLightingData: 0
   m_MinVertexDistance: 0.1
-  m_MaskInteraction: 0
   m_Autodestruct: 0
   m_Emitting: 1
   m_ApplyActiveColorSpace: 0
@@ -29810,7 +30113,7 @@ ParticleSystem:
     vectorLabel1_3: W
 --- !u!199 &2969068313322230367
 ParticleSystemRenderer:
-  serializedVersion: 6
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -29829,6 +30132,8 @@ ParticleSystemRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -29850,9 +30155,11 @@ ParticleSystemRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 965
+  m_MaskInteraction: 0
   m_RenderMode: 0
   m_MeshDistribution: 0
   m_SortMode: 0
@@ -29884,4 +30191,3 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
-  m_MaskInteraction: 0

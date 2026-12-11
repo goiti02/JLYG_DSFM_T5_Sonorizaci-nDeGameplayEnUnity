@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe53f7c8d6090d845b1a8397a09d29f2, type: 3}
+  m_Name: Zone_Pozo
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem.AudioZoneProfile
+  zoneId: Pozo
+  priority: 2
+  crossfadeDuration: 1.5
+  musicTrack:
+    clip: {fileID: 0}
+    variations: []
+    bus: 1
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.65
+    pitch: 1
+    randomizePitch: 0
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 1
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  ambientTrack:
+    clip: {fileID: 8300000, guid: 4b27eff9e8955cb4cb13c61aea46a366, type: 3}
+    variations: []
+    bus: 2
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.55
+    pitch: 1
+    randomizePitch: 0
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 1
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0

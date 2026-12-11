@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ab1d23af98c0a74fb2419fe47e5b739, type: 3}
+  m_Name: Surface_Wood
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem.SurfaceAudioData
+  surfaceName: Madera / Plataformas
+  tags:
+  - Wood
+  - Platform
+  physicsMaterials: []
+  surfaceSprites:
+  - {fileID: 21300220, guid: 7810966f0f690954c87305933cabf2b0, type: 3}
+  - {fileID: -3806943691756881100, guid: 7810966f0f690954c87305933cabf2b0, type: 3}
+  - {fileID: -962671683, guid: 7810966f0f690954c87305933cabf2b0, type: 3}
+  - {fileID: 21300224, guid: 7810966f0f690954c87305933cabf2b0, type: 3}
+  footstepSounds:
+  - clip: {fileID: 8300000, guid: db329c1e8ea14cd4a90edca9f1f43f63, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  - clip: {fileID: 8300000, guid: 13dc7f8e9a6b5944a9bfc585f1125319, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  - clip: {fileID: 8300000, guid: 36853615709fc3e47a53fd36d6065cd8, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  - clip: {fileID: 8300000, guid: db9e91cd0c98b8f4b98eb6bd035ea46b, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  - clip: {fileID: 8300000, guid: 5cb2781fe1e1b1340994ee24f4244449, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  landSound:
+    clip: {fileID: 8300000, guid: db329c1e8ea14cd4a90edca9f1f43f63, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.85
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.9
+    maxPitch: 1.05
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d19cbd4b75ad86a4fb320a6e66147de4, type: 3}
+  m_Name: SurfaceAudioDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem.SurfaceAudioDatabase
+  surfaces:
+  - {fileID: 11400000, guid: d9176a235afadbf42b8322e7ce556f1d, type: 2}
+  - {fileID: 11400000, guid: 7a7efc0573ac5e84f983e3361c0f8e80, type: 2}
+  - {fileID: 11400000, guid: a70709f03a184124abf0741314f0096d, type: 2}
+  defaultSurface: {fileID: 11400000, guid: a70709f03a184124abf0741314f0096d, type: 2}

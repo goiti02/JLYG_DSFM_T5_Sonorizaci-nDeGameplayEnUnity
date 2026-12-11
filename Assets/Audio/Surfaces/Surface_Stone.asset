@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ab1d23af98c0a74fb2419fe47e5b739, type: 3}
+  m_Name: Surface_Stone
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem.SurfaceAudioData
+  surfaceName: Piedra / Cueva
+  tags:
+  - Stone
+  - Rock
+  - Cave
+  physicsMaterials: []
+  surfaceSprites:
+  - {fileID: -165842842815409228, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -4074374073859113712, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 6333894117215390091, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 1589211917, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -6372023820265877523, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 511756479, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -9023639060672660837, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -2205998391313803506, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 2013731596871720695, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 1892006572, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -1510705326, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -4858993238434676519, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 9010694813402389174, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 4613191063708931351, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -3157895660207498662, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -4320511653828587813, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -6300742171306219350, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 59002303270103204, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 7526949865956556576, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -48007363876803032, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 3385635046494675186, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 1140266542427505824, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -8569558232772372861, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 3448590907577752742, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -4449845688393832668, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 7149495969167708271, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 7887559656136022619, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 806825461475872667, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 3046535596759301673, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -8691193848492924058, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: 7916991415720903365, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -7876042381529890192, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  - {fileID: -5987668019317818230, guid: 157cbc340d2b7e64ab85168e80e95550, type: 3}
+  footstepSounds:
+  - clip: {fileID: 8300000, guid: 08ecb943578266e43953270590bc7458, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  - clip: {fileID: 8300000, guid: 62d7cb8b541d6524ab76b93ddd2be5cd, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  - clip: {fileID: 8300000, guid: c557f023d26a3ea40be905126f43cd34, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  - clip: {fileID: 8300000, guid: a99c926c68f79204baf31c6a93f754ef, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  - clip: {fileID: 8300000, guid: df374897a4b3c2e4bb0c3b13d034e7d1, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  - clip: {fileID: 8300000, guid: e0d0a4cdc920c9144a4ffd7c6e52901b, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.92
+    maxPitch: 1.08
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
+  landSound:
+    clip: {fileID: 8300000, guid: 08ecb943578266e43953270590bc7458, type: 3}
+    variations: []
+    bus: 3
+    mixerGroupOverride: {fileID: 0}
+    volume: 0.85
+    pitch: 1
+    randomizePitch: 1
+    minPitch: 0.9
+    maxPitch: 1.05
+    loop: 0
+    priority: 128
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 25
+    rolloffMode: 0
+    bypassReverbZones: 0
+    ignoreListenerPause: 0
